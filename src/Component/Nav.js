@@ -3,7 +3,7 @@ import React from 'react'
 const Nav = () => {
   return (
     <>
-        <nav className="navbar navbar-expand-lg bg-body-white nav-js shadow-lg sticky-top w-100 h-25">
+        <nav className="navbar navbar-expand-lg bg-body-white nav-js shadow-lg sticky-top h-25">
             <div className="container-fluid bg-white">
                 <a className="navbar-brand" href="#">
                     <img className='sqi-img' src={require('../sqi logo.jpg')} alt="" />

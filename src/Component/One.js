@@ -3,7 +3,7 @@ import React from 'react'
 const One = () => {
   return (
     <>
-        <div className='container-fluid d-flex bigdiv bg-danger justify-content-evenly'>
+        <div className='container-fluid d-flex bigdiv justify-content-evenly'>
             <div className='big-textdiv'>
                 <div>
                     <h1 className='big-text'>Study to become a global talent</h1>
